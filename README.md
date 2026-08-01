@@ -23,8 +23,8 @@ The customer is the hero, your brand is the guide, and clarity beats cleverness 
 ## Install
 
 ```bash
-git clone https://github.com/itspokchop93/storybrand-skill.git
-cp -R storybrand-skill ~/.claude/skills/storybrand
+git clone https://github.com/itspokchop93/pokchop-storybrand.git
+cp -R pokchop-storybrand ~/.claude/skills/pokchop-storybrand
 ```
 
 ## Layout
